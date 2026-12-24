@@ -4,6 +4,10 @@ Bu proje, Netflix'in ikonik logosundan ilham alınarak yalnızca HTML ve CSS kul
 
 Projenin amacı CSS ile şekil oluşturma, dönüşüm efektleri ve animasyon özelliklerini kullanarak Netflix logosunun görünümünü yeniden oluşturmaktır.
 
+## 🌐 Project Preview
+
+![Netflix Logo Animation](/netflix-preview.png)
+
 ## ✨ Özellikler
 
 - Netflix logosunun CSS ile oluşturulması.
